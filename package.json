@@ -1,0 +1,16 @@
+{
+  "name": "mobile-first-placeholder",
+  "version": "1.0.0",
+  "description": "A mobile-first placeholder website indicating that it is under construction.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'No build process defined.'"
+  },
+  "author": "Alex",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
